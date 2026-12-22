@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "name": "Salah",
+  "short_name": "Salah",
+  "description": "15 Durood, 12 Duas, 15 Zikr, 25 Islamic Battles, 10 Neki, Ayatul Kursi & complete Namaz guide in Arabic, Urdu, Hindi & English.",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#030706",
+  "theme_color": "#0b2d21",
+  "categories": [
+    "lifestyle",
+    "books",
+    "education"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
